@@ -1,0 +1,8 @@
+source,title,company,location,salary,job_type,posted_date,url,description,scraped_at,file
+indeed,Backend Developer,High Output Ventures,Remote,,,,https://ie.indeed.com/jobs?q=Backend+Engineer&l=&fromage=1&vjk=83d88135213cf6d1,"Job Description
+- Proficiency in backend web development in Typescript/Javascript (NodeJS).
+- Proficiency in widely-used DBMS technologies, such as:
+  - MongoDB
+  - PostgreSQL
+- Knowledge of version c",2026-01-17T14:38:04.159757,indeed_Backend_Developer_20260117_143849.json
+indeed,Community Colorectal clinical nurse,Ceannaire Medical Ltd,"Dublin, County Dublin","€50,000–€80,000 a year","Permanent, Part-time, Full-time",,https://ie.indeed.com/jobs?q=Nurse&l=&from=searchOnHP&vjk=11739d4cacda644f,Ceannaire Medical Ltd is an Irish privately held medical device distributor operating across Ireland and the UK that specialises in the distribution of unique devices. We take pride in supporting heal,2026-01-17T14:39:57.896314,indeed_Community_Colorectal_clinical__20260117_144047.json
