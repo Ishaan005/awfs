@@ -1,0 +1,12 @@
+{
+  "source": "indeed",
+  "title": "Backend Developer",
+  "company": "High Output Ventures",
+  "location": "Remote",
+  "salary": null,
+  "job_type": null,
+  "description": "Job Description\n- Proficiency in backend web development in Typescript/Javascript (NodeJS).\n- Proficiency in widely-used DBMS technologies, such as:\n  - MongoDB\n  - PostgreSQL\n- Knowledge of version control (git)\n- Experience in any of the following is an advantage:\n  - CQRS + Event sourcing\n  - Microservices\n  - REST\n  - GraphQL\n  - gRPC\n  - ActiveMQ\n  - Redis\n  - Docker\nResponsibilities\n- Participate in the entire application lifecycle focusing on building the backend software\n- Write clean code and tests to develop a functional and reliable APIs for web applications\n- Collaborate with Frontend Engineers to integrate APIs\n- Build reusable code and libraries to simplify future developments\n- Troubleshoot and debug applications\n- Collaborate with various departments such as product and design to gather specifications and requirements\n- Collaborate and work with QA to ensure high-quality output\n- Follow emerging technologies\n- Adapt to reasonable changes\nWorking Hours: 10:00 AM - 6:00 PM UTC+01:00 or 4:00 PM - 12:00 AM GMT +8",
+  "url": "https://ie.indeed.com/jobs?q=Backend+Engineer&l=&fromage=1&vjk=83d88135213cf6d1",
+  "posted_date": null,
+  "scraped_at": "2026-01-17T14:38:04.159757"
+}
