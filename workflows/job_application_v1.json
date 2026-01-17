@@ -1,0 +1,490 @@
+{
+  "workflow_id": "job_application_v1",
+  "name": "Generalized Job Application Form Submission",
+  "description": "A workflow to fill out and submit a typical multi-step job application form, including personal details and document upload.",
+  "version": "1.0.0",
+  "created_at": "2026-01-17 11:28:23.061445",
+  "updated_at": null,
+  "start_url": null,
+  "variables": [
+    {
+      "name": "JOB_APPLICATION_URL",
+      "description": "The specific URL for the job application page.",
+      "variable_type": "string",
+      "required": true,
+      "default_value": null,
+      "example_value": "https://careers.example.com/apply/software-engineer"
+    },
+    {
+      "name": "FIRST_NAME",
+      "description": "Applicant's first name.",
+      "variable_type": "string",
+      "required": true,
+      "default_value": null,
+      "example_value": "John"
+    },
+    {
+      "name": "LAST_NAME",
+      "description": "Applicant's last name.",
+      "variable_type": "string",
+      "required": true,
+      "default_value": null,
+      "example_value": "Doe"
+    },
+    {
+      "name": "EMAIL_ADDRESS",
+      "description": "Applicant's email address.",
+      "variable_type": "string",
+      "required": true,
+      "default_value": null,
+      "example_value": "john.doe@email.com"
+    },
+    {
+      "name": "PHONE_NUMBER",
+      "description": "Applicant's phone number.",
+      "variable_type": "string",
+      "required": true,
+      "default_value": null,
+      "example_value": "555-123-4567"
+    },
+    {
+      "name": "PORTFOLIO_URL",
+      "description": "Link to portfolio, LinkedIn, or personal website.",
+      "variable_type": "string",
+      "required": false,
+      "default_value": null,
+      "example_value": "https://linkedin.com/in/johndoe"
+    },
+    {
+      "name": "RESUME_FILE_PATH",
+      "description": "Local path to the resume/CV file for upload.",
+      "variable_type": "string",
+      "required": true,
+      "default_value": null,
+      "example_value": "/path/to/resume.pdf"
+    }
+  ],
+  "steps": [
+    {
+      "step_id": "step-1-navigate",
+      "step_number": 1,
+      "action_type": "navigate",
+      "semantic_intent": "Navigate to the job application URL",
+      "description": "Open the specific job application page.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [],
+        "semantic_name": null,
+        "css_selector": null,
+        "xpath": null,
+        "text_match": null,
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "JOB_APPLICATION_URL",
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": [
+        "Different starting URLs"
+      ]
+    },
+    {
+      "step_id": "step-2-start-app",
+      "step_number": 2,
+      "action_type": "click",
+      "semantic_intent": "Click the 'Start Application' or 'Apply Now' button",
+      "description": "Initiate the application process if required.",
+      "selector_strategy": {
+        "primary_strategy": "text_content",
+        "fallback_strategies": [
+          "css",
+          "xpath"
+        ],
+        "semantic_name": "Start application",
+        "css_selector": "#start-application-btn, .apply-now-button, [data-testid='start-btn']",
+        "xpath": null,
+        "text_match": "apply|start|continue",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": null,
+      "target_url": null,
+      "is_optional": true,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": [
+        "Button text varies: 'Click start application', 'Click apply now', 'Start application'"
+      ]
+    },
+    {
+      "step_id": "step-3-input-first-name",
+      "step_number": 3,
+      "action_type": "input",
+      "semantic_intent": "Enter first name",
+      "description": "Input the applicant's first name.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [
+          "css",
+          "semantic"
+        ],
+        "semantic_name": "First name",
+        "css_selector": "#first-name, input[name='firstName'], #applicant-first-name",
+        "xpath": null,
+        "text_match": "first name",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "FIRST_NAME",
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": []
+    },
+    {
+      "step_id": "step-4-input-last-name",
+      "step_number": 4,
+      "action_type": "input",
+      "semantic_intent": "Enter last name",
+      "description": "Input the applicant's last name.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [
+          "css",
+          "semantic"
+        ],
+        "semantic_name": "Last name",
+        "css_selector": "#last-name, input[name='lastName'], #applicant-last-name",
+        "xpath": null,
+        "text_match": "last name",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "LAST_NAME",
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": []
+    },
+    {
+      "step_id": "step-5-input-email",
+      "step_number": 5,
+      "action_type": "input",
+      "semantic_intent": "Enter email address",
+      "description": "Input the applicant's email address.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [
+          "css",
+          "semantic"
+        ],
+        "semantic_name": "Email",
+        "css_selector": "#email, input[name='email'], #applicant-email",
+        "xpath": null,
+        "text_match": "email",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "EMAIL_ADDRESS",
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": []
+    },
+    {
+      "step_id": "step-6-input-phone",
+      "step_number": 6,
+      "action_type": "input",
+      "semantic_intent": "Enter phone number",
+      "description": "Input the applicant's phone number.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [
+          "css",
+          "semantic"
+        ],
+        "semantic_name": "Phone",
+        "css_selector": "#phone, input[name='phone'], #applicant-phone",
+        "xpath": null,
+        "text_match": "phone",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "PHONE_NUMBER",
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": []
+    },
+    {
+      "step_id": "step-7-click-next",
+      "step_number": 7,
+      "action_type": "click",
+      "semantic_intent": "Click 'Next' or 'Continue' to proceed to the next section",
+      "description": "Move from the personal information section to the next step (e.g., experience/links).",
+      "selector_strategy": {
+        "primary_strategy": "text_content",
+        "fallback_strategies": [
+          "css",
+          "aria_label"
+        ],
+        "semantic_name": "Next step",
+        "css_selector": "#next-step-btn, #continue-btn, .next-section",
+        "xpath": null,
+        "text_match": "next|continue",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": null,
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": [
+        "Button text varies: 'Click next step', 'Continue to next section', 'Go to next section'"
+      ]
+    },
+    {
+      "step_id": "step-8-input-portfolio",
+      "step_number": 8,
+      "action_type": "input",
+      "semantic_intent": "Enter portfolio/LinkedIn/website URL",
+      "description": "Input a link to the applicant's professional profile.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [
+          "css"
+        ],
+        "semantic_name": "LinkedIn|Portfolio|Website",
+        "css_selector": "#linkedin-url, #portfolio-url, #website-url",
+        "xpath": null,
+        "text_match": "linkedin|portfolio|website",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "PORTFOLIO_URL",
+      "target_url": null,
+      "is_optional": true,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": [
+        "Semantic goal is consistent (entering a link), but field name varies (LinkedIn, Portfolio, Website)"
+      ]
+    },
+    {
+      "step_id": "step-9-upload-resume",
+      "step_number": 9,
+      "action_type": "input",
+      "semantic_intent": "Upload resume/CV file",
+      "description": "Trigger the file upload dialog for the resume.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [
+          "css"
+        ],
+        "semantic_name": "Upload Resume|CV",
+        "css_selector": "#resume-upload, .resume-dropzone input, #cv-upload",
+        "xpath": null,
+        "text_match": "resume|cv|upload",
+        "aria_label": "Upload file",
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": "RESUME_FILE_PATH",
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": [
+        "Element description varies ('resume upload button', 'to upload resume', 'CV upload')"
+      ]
+    },
+    {
+      "step_id": "step-10-submit",
+      "step_number": 10,
+      "action_type": "click",
+      "semantic_intent": "Submit the application form",
+      "description": "Final click to submit the completed application.",
+      "selector_strategy": {
+        "primary_strategy": "text_content",
+        "fallback_strategies": [
+          "css",
+          "role"
+        ],
+        "semantic_name": "Submit application",
+        "css_selector": "#submit-application, button[type='submit'], #final-submit",
+        "xpath": null,
+        "text_match": "submit|apply|final",
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": null,
+      "input_variable": null,
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": [
+        "Button text varies: 'Submit application', 'Final submit'"
+      ]
+    },
+    {
+      "step_id": "step-11-wait",
+      "step_number": 11,
+      "action_type": "wait",
+      "semantic_intent": "Wait for submission confirmation or page load",
+      "description": "Pause execution to ensure the submission is processed.",
+      "selector_strategy": {
+        "primary_strategy": "semantic",
+        "fallback_strategies": [],
+        "semantic_name": null,
+        "css_selector": null,
+        "xpath": null,
+        "text_match": null,
+        "aria_label": null,
+        "role": null,
+        "exact_match": false,
+        "case_sensitive": false
+      },
+      "input_value": "5000",
+      "input_variable": null,
+      "target_url": null,
+      "is_optional": false,
+      "optional_condition": null,
+      "fallback_actions": [],
+      "max_retries": 3,
+      "timeout_ms": 30000,
+      "confidence": "high",
+      "source_traces": [
+        "trace1",
+        "trace2",
+        "trace3"
+      ],
+      "variations": []
+    }
+  ],
+  "conditional_branches": [],
+  "source_traces": [
+    "demo_job_application_1",
+    "demo_job_application_2",
+    "demo_job_application_3"
+  ],
+  "synthesis_confidence": 0.95,
+  "llm_model": "gpt-4o-mini",
+  "total_steps": 11,
+  "optional_steps": 2
+}

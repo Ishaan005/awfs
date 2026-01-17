@@ -1,0 +1,28 @@
+{
+  "agent_path": "agents/demo_job_application_agent.py",
+  "workflow_id": "a67e52d4-f35b-4cf0-a435-f99dd1c597dc",
+  "workflow_name": "demo_job_application",
+  "success": false,
+  "status": "failed",
+  "error": null,
+  "error_traceback": null,
+  "execution_time_seconds": 8.637538,
+  "logs_path": "logs/executions/demo_job_application_agent_20260117_112117/execution.log",
+  "screenshots_dir": "logs/screenshots/demo_job_application_agent_20260117_112117",
+  "started_at": "2026-01-17T11:21:17.327103",
+  "completed_at": "2026-01-17T11:21:25.964641",
+  "context": {
+    "total_steps": 2,
+    "failed_steps": 1,
+    "skipped_steps": 0,
+    "variables": {
+      "first_name": "Demo",
+      "last_name": "User",
+      "email": "demo.user@example.com",
+      "phone": "555-000-1234",
+      "linkedin_url": "https://linkedin.com/in/demouser",
+      "resume_path": "./demo_resume.pdf",
+      "target_url": "https://httpbin.org/forms/post"
+    }
+  }
+}

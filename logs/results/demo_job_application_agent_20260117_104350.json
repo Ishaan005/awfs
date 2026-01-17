@@ -1,0 +1,15 @@
+{
+  "agent_path": "agents/demo_job_application_agent.py",
+  "workflow_id": "unknown",
+  "workflow_name": "Unknown Workflow",
+  "success": false,
+  "status": "error",
+  "error": "name 'false' is not defined",
+  "error_traceback": "Traceback (most recent call last):\n  File \"/Users/ishaan/Repositories/awfs/agents/runner.py\", line 177, in run_agent\n    context = await asyncio.wait_for(\n              ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ishaan/.pyenv/versions/3.11.12/lib/python3.11/asyncio/tasks.py\", line 489, in wait_for\n    return fut.result()\n           ^^^^^^^^^^^^\n  File \"/Users/ishaan/Repositories/awfs/agents/demo_job_application_agent.py\", line 427, in run\n    result = await self._step_1_navigate_to_application_page()\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ishaan/Repositories/awfs/agents/demo_job_application_agent.py\", line 173, in _step_1_navigate_to_application_page\n    \"is_optional\": false,\n                   ^^^^^\nNameError: name 'false' is not defined\n",
+  "execution_time_seconds": 1.48719,
+  "logs_path": "logs/executions/demo_job_application_agent_20260117_104350/execution.log",
+  "screenshots_dir": "logs/screenshots/demo_job_application_agent_20260117_104350",
+  "started_at": "2026-01-17T10:43:50.474485",
+  "completed_at": "2026-01-17T10:43:51.961675",
+  "context": null
+}

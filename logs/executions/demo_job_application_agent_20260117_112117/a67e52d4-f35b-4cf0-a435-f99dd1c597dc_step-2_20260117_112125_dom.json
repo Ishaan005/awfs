@@ -1,0 +1,6 @@
+{
+  "url": "about:blank",
+  "title": "Starting agent 66fd...",
+  "html": "<html><head><title>Starting agent 66fd...</title><style>\n\t\t\t\t\t\t#pretty-loading-animation {\n\t\t\t\t\t\t\t/*backdrop-filter: blur(2px) brightness(0.9);*/\n\t\t\t\t\t\t}\n\t\t\t\t\t\t#pretty-loading-animation img {\n\t\t\t\t\t\t\tuser-select: none;\n\t\t\t\t\t\t\tpointer-events: none;\n\t\t\t\t\t\t}\n\t\t\t\t\t</style></head><body><div id=\"pretty-loading-animation\" style=\"position: fixed; top: 0px; left: 0px; width: 100vw; height: 100vh; background: rgb(0, 0, 0); z-index: 99999; overflow: hidden;\"><img src=\"https://cf.browser-use.com/logo.svg\" alt=\"Browser-Use\" style=\"width: 200px; height: auto; position: absolute; left: 585.069px; top: 752.064px; z-index: 2; opacity: 0.8;\"></div></body></html>",
+  "timestamp": "2026-01-17T11:21:25.634091"
+}

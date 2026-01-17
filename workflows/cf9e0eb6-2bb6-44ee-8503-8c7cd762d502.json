@@ -1,0 +1,19 @@
+{
+  "workflow_id": "cf9e0eb6-2bb6-44ee-8503-8c7cd762d502",
+  "name": "Job Application Workflow",
+  "description": "Workflow synthesized from 1 traces",
+  "version": "1.0.0",
+  "created_at": "2026-01-17T08:28:01.733975",
+  "updated_at": null,
+  "start_url": null,
+  "variables": [],
+  "steps": [],
+  "conditional_branches": [],
+  "source_traces": [
+    "job_application_run1"
+  ],
+  "synthesis_confidence": 0.7,
+  "llm_model": null,
+  "total_steps": 0,
+  "optional_steps": 0
+}

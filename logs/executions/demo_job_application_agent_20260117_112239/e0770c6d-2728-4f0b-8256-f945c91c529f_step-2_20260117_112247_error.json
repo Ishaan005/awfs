@@ -1,0 +1,26 @@
+{
+  "timestamp": "20260117_112247",
+  "workflow_id": "e0770c6d-2728-4f0b-8256-f945c91c529f",
+  "workflow_name": "demo_job_application",
+  "step_id": "step-2",
+  "step_number": 2,
+  "action_type": "input",
+  "semantic_intent": "Enter first name",
+  "error_type": "ElementNotFoundError",
+  "error_message": "Element not found with any selector. Tried: []",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/ishaan/Repositories/awfs/agents/runtime.py\", line 640, in execute_step\n    await retry_with_backoff(\n  File \"/Users/ishaan/Repositories/awfs/agents/runtime.py\", line 174, in retry_with_backoff\n    raise last_exception\n  File \"/Users/ishaan/Repositories/awfs/agents/runtime.py\", line 158, in retry_with_backoff\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ishaan/Repositories/awfs/agents/runtime.py\", line 710, in _execute_action\n    element, selector_used = await self.element_finder.find_element(selectors)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ishaan/Repositories/awfs/agents/runtime.py\", line 243, in find_element\n    raise ElementNotFoundError(error_msg)\nagents.runtime.ElementNotFoundError: Element not found with any selector. Tried: []\n",
+  "retries": 3,
+  "variables": {
+    "first_name": "Demo",
+    "last_name": "User",
+    "email": "demo.user@example.com",
+    "phone": "555-000-1234",
+    "linkedin_url": "https://linkedin.com/in/demouser",
+    "resume_path": "./demo_resume.pdf",
+    "target_url": "https://httpbin.org/forms/post"
+  },
+  "paths": {
+    "dom_snapshot": "logs/executions/demo_job_application_agent_20260117_112239/e0770c6d-2728-4f0b-8256-f945c91c529f_step-2_20260117_112247_dom.json",
+    "screenshot": "logs/executions/demo_job_application_agent_20260117_112239/e0770c6d-2728-4f0b-8256-f945c91c529f_step-2_20260117_112247_screenshot.png"
+  }
+}

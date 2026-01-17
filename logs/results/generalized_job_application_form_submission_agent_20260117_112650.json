@@ -1,0 +1,15 @@
+{
+  "agent_path": "agents/generalized_job_application_form_submission_agent.py",
+  "workflow_id": "unknown",
+  "workflow_name": "Unknown Workflow",
+  "success": false,
+  "status": "error",
+  "error": "Missing required variables: ['APPLICATION_URL']",
+  "error_traceback": "Traceback (most recent call last):\n  File \"/Users/ishaan/Repositories/awfs/agents/runner.py\", line 170, in run_agent\n    agent = agent_class(\n            ^^^^^^^^^^^^\n  File \"/Users/ishaan/Repositories/awfs/agents/generalized_job_application_form_submission_agent.py\", line 98, in __init__\n    self._validate_variables()\n  File \"/Users/ishaan/Repositories/awfs/agents/generalized_job_application_form_submission_agent.py\", line 110, in _validate_variables\n    raise ValueError(f\"Missing required variables: {missing}\")\nValueError: Missing required variables: ['APPLICATION_URL']\n",
+  "execution_time_seconds": 0.009425,
+  "logs_path": "logs/executions/generalized_job_application_form_submission_agent_20260117_112650/execution.log",
+  "screenshots_dir": "logs/screenshots/generalized_job_application_form_submission_agent_20260117_112650",
+  "started_at": "2026-01-17T11:26:50.351526",
+  "completed_at": "2026-01-17T11:26:50.360951",
+  "context": null
+}
